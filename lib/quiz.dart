@@ -14,7 +14,7 @@ class Quiz extends StatefulWidget {
 }
 
 class _QuizeState extends State<Quiz> {
-  final List<String> _selectedAnswers = [];
+  List<String> _selectedAnswers = [];
 
   // Widget? activeScreen; (for init)
 
@@ -45,6 +45,7 @@ class _QuizeState extends State<Quiz> {
 
   void restartQuiz() {
     setState(() {
+      _selectedAnswers = [];
       _activeScreen = 'questions-screen';
     });
   }
